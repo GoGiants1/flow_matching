@@ -8,24 +8,26 @@
 [![License: CC BY-NC 4.0](assets/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![PyPI](https://img.shields.io/pypi/v/flow-matching)](https://pypi.org/project/flow-matching/)
 
-
 </div>
 
 `flow_matching` is a PyTorch library for Flow Matching algorithms, featuring continuous and discrete implementations. It includes examples for both text and image modalities. This repository is part of [Flow Matching Guide and Codebase](https://arxiv.org/abs/2412.06264).
-
 
 ![](./assets/teaser.png)
 
 ## Installation
 
 This repository requires Python 3.9 and Pytorch 2.1 or greater. To install the latest version run:
+
 ```
-pip install flow_matching
+uv venv --seed -p python3.12
+
+pip install pytorch flow_matching
 ```
 
 ## Repository structure
 
 The core and example folders are structured in the following way:
+
 ```bash
 .
 ├── flow_matching                  # Core library
@@ -43,24 +45,27 @@ The core and example folders are structured in the following way:
     ├── ...
     ├── image
     │       └── ...
-    └── text 
+    └── text
             └── ...
 ```
 
 ## Development
 
 To create a conda environment with all required dependencies, run:
+
 ```
 conda env create -f environment.yml
 conda activate flow_matching
 ```
 
 Install pre-commit hook. This will ensure that all linting is done on each commit
+
 ```
 pre-commit install
 ```
 
 Install the `flow_matching` package in an editable mode:
+
 ```
 pip install -e .
 ```
@@ -73,9 +78,10 @@ We provide [training examples](examples). Under this folder, you can find synthe
 
 #### Do you release pre-trained models?
 
-In this version, we don't release pre-trained models. All models under [examples](examples) can be trained from scratch by a single running command. 
+In this version, we don't release pre-trained models. All models under [examples](examples) can be trained from scratch by a single running command.
 
 #### How to contribute to this codebase?
+
 Please follow the [contribution guide](CONTRIBUTING.md).
 
 ## License
@@ -88,12 +94,12 @@ If you found this repository useful, please cite the following.
 
 ```
 @misc{lipman2024flowmatchingguidecode,
-      title={Flow Matching Guide and Code}, 
+      title={Flow Matching Guide and Code},
       author={Yaron Lipman and Marton Havasi and Peter Holderrieth and Neta Shaul and Matt Le and Brian Karrer and Ricky T. Q. Chen and David Lopez-Paz and Heli Ben-Hamu and Itai Gat},
       year={2024},
       eprint={2412.06264},
       archivePrefix={arXiv},
       primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2412.06264}, 
+      url={https://arxiv.org/abs/2412.06264},
 }
 ```
