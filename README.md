@@ -21,7 +21,7 @@ This repository requires Python 3.9 and Pytorch 2.1 or greater. To install the l
 ```
 uv venv --seed -p python3.12
 
-pip install pytorch flow_matching
+uv pip install torch flow_matching
 ```
 
 ## Repository structure
